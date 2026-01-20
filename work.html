@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suhana Qureshi | Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="work-style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Suhana Qureshi</div>
+            <ul class="nav-links">
+                <li><a href="index.html#hero">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#skills">Skills</a></li>
+                <li><a href="work.html" class="active-link">Work</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Work Page Hamburger -->
+<div class="work-hamburger" id="workHamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<!-- Mobile Nav Menu -->
+<ul class="work-nav-links" id="workNav">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#skills">Skills</a></li>
+    <li><a href="work.html">Work</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+</ul>
+
+
+    <div class="container">
+        <header class="work-page-header">
+            <h1 class="hero-title">The Versatile Pro: </h1>
+            <h3>From Viral Reels to Long-Form Cinema | Expert Editing for Every Screen.</h3>
+           
+           
+        </header>
+
+        <h2 class="section-title">Long-form Edits</h2>
+        <div class="slider-outer-wrapper">
+            <div class="swiper yt-slider">
+                <div class="swiper-wrapper" id="yt-wrapper">
+                    </div>
+                <div class="swiper-pagination"></div>
+            </div>
+            <div class="swiper-button-next ext-nav"></div>
+            <div class="swiper-button-prev ext-nav"></div>
+        </div>
+
+        <h2 class="section-title">Social Media Reels</h2>
+        <div class="reels-grid">
+            
+            <div class="reel-card">
+                <div class="reel-video-wrapper">
+                    <video controls muted loop autoplay playsinline preload="metadata">
+                        <source src="assets/videos/reel (1).mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="work-info">
+                    <h3>Cafe Promo Edit</h3>
+                    <p>AI Voice | SFX | Visual Curation| Motion Graphics</p>
+                </div>
+            </div>
+
+            <div class="reel-card">
+                <div class="reel-video-wrapper">
+                    <video controls muted loop autoplay playsinline preload="metadata">
+                        <source src="assets/videos/reel (7).mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="work-info">
+                    <h3>Match Cut Edit</h3>
+                    <p>SFX | Transitions | Music</p>
+                </div>
+            </div>
+
+            <div class="reel-card" id="school-promo">
+                <div class="reel-video-wrapper">
+                    <video controls muted loop autoplay playsinline preload="metadata">
+                        <source src="assets/videos/reel (2).mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="work-info">
+                    <h3>Educational Promo</h3>
+                    <p>AI Voice | SFX | Visual Curation| Motion Graphics</p>
+                </div>
+            </div>
+
+            <div class="reel-card" id="reel-edit">
+                <div class="reel-video-wrapper">
+                    <video controls muted loop autoplay playsinline preload="metadata">
+                        <source src="assets/videos/reel (3).mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="work-info">
+                    <h3>Podcast Edit]</h3>
+                    <p>Music | SFX | Cuts | Captions</p>
+                </div>
+            </div>
+
+            <div class="reel-card">
+                <div class="reel-video-wrapper">
+                    <video controls muted loop autoplay playsinline preload="metadata">
+                        <source src="assets/videos/reel (4).mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="work-info">
+                    <h3>Glitch Match Cut Edit/h3>
+                    <p> Effects | SFX | Transitions | Cuts</p>
+                </div>
+            </div>
+
+            <div class="reel-card">
+                <div class="reel-video-wrapper">
+                    <video controls muted loop autoplay playsinline preload="metadata">
+                        <source src="assets/videos/reel (5).mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="work-info">
+                    <h3>Typography Edit</h3>
+                    <p>Text Animation | SFX | Music</p>
+                </div>
+            </div>
+
+            <div class="reel-card">
+                <div class="reel-video-wrapper">
+                    <video controls muted loop autoplay playsinline preload="metadata">
+                        <source src="assets/videos/reel (6).mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="work-info">
+                    <h3>Beat-Sync Edit</h3>
+                    <p>Transitions | Effects | SFX | Cuts</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="video-modal" id="videoModal">
+        <span class="close-modal" id="closeModal">&times;</span>
+        <div class="modal-content">
+            <iframe id="modalIframe" src="" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="work-script.js"></script>
+    
+    <script>
+        const observerOptions = {
+            threshold: 0.5 // Play when 50% of the video is visible
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.play();
+                } else {
+                    entry.target.pause();
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('video').forEach(video => {
+            observer.observe(video);
+        });
+const workHamburger = document.getElementById("workHamburger");
+const workNav = document.getElementById("workNav");
+
+workHamburger.addEventListener("click", () => {
+    workHamburger.classList.toggle("active");
+    workNav.classList.toggle("active");
+});
+
+// Close menu on link click
+document.querySelectorAll(".work-nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        workHamburger.classList.remove("active");
+        workNav.classList.remove("active");
+    });
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,218 @@
+/* Container to push icons outside */
+.slider-outer-wrapper {
+    position: relative;
+    padding: 25 5px; 
+    margin-bottom: 40px;
+}
+
+/* The actual slider area */
+.yt-slider {
+    width: 100%;
+    overflow: hidden;
+    padding-block-end: 80px !important;
+}
+.swiper-pagination-bullet {
+    width: 10px;
+    height: 10px;
+    background: rgba(102, 102, 102, 0.35);
+    opacity: 0.5;
+    transition: all 0.3s ease;
+}
+.swiper-pagination-bullet-active {
+    background: #00d4ff;
+    width: 10px;           /* makes it bold */
+    border-radius: 10px;  /* pill style */
+}
+.swiper-pagination-bullet-active {
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.7);
+}
+
+
+/* External Icons Styling */
+.ext-nav {
+    color: #00d4ff !important;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px !important;
+}
+.swiper-button-next.ext-nav { right: 0; width: 10px; }
+.swiper-button-prev.ext-nav { left: 0; }
+
+/* The Video Boxes - Forced Uniformity */
+.doc-card {
+    background: #151515;
+    border-radius: 12px;
+    border: 1px solid #333;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+.doc-card:hover { border-color: #00d4ff; transform: scale(1.03); }
+
+.thumb-box {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* 16:9 ratio */
+    background: #000;
+}
+.thumb-box img {
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    opacity: 0.8;
+}
+
+/* --- NEW REELS GRID STYLING --- */
+.reels-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.reel-card {
+    background: #151515;
+    border-radius: 12px;
+    border: 1px solid #333;
+    overflow: hidden;
+    transition: 0.3s;
+}
+.reel-card:hover { border-color: #00d4ff; transform: translateY(-5px); }
+
+.reel-video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-bottom: 177.78%; /* Vertical 9:16 Ratio for Reels */
+    background: #000;
+}
+
+.reel-video-wrapper video {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    object-fit: cover;
+}
+
+.reel-card .work-info {
+    padding: 15px;
+    text-align: center;
+}
+.reel-card .work-info h3 { color: #fff; margin: 0 0 5px; font-size: 1.1rem; }
+.reel-card .work-info p { color: #00d4ff; margin: 0; font-size: 12px; }
+
+/* MODAL UPDATED FOR CENTERING */
+.video-modal {
+    display: none; 
+    position: fixed; 
+    z-index: 9999;
+    left: 0; 
+    top: 0; 
+    width: 100%; 
+    height: 100%; 
+    background: rgba(0,0,0,0.95);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    position: relative; 
+    width: 90%; 
+    max-width: 1000px; 
+    aspect-ratio: 16/9;
+    background: #000;
+    box-shadow: 0 0 50px rgba(0,0,0,0.5);
+}
+
+#modalIframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.close-modal { 
+    position: absolute; 
+    top: 270px; 
+    right: 30px; 
+    color: #fff; 
+    font-size: 50px; 
+    cursor: pointer; 
+    line-height: 1;
+}
+.close-modal:hover { color: #00d4ff; }
+/* ================= WORK PAGE HAMBURGER ================= */
+
+.work-hamburger {
+    position: fixed;
+    top: 32px;
+    left: 350px;
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+    z-index: 10001;
+}
+
+.work-hamburger span {
+    width: 28px;
+    height: 3px;
+    background: #00d4ff;
+    border-radius: 2px;
+    transition: 0.3s ease;
+}
+
+/* Mobile Nav Menu */
+.work-nav-links {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0,0,0,0.96);
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    transition: left 0.4s ease;
+    z-index: 10000;
+}
+
+.work-nav-links li a {
+    color: #00d4ff;
+    font-size: 1.8rem;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Active States */
+.work-nav-links.active {
+    left: 0;
+}
+
+.work-hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(6px, 6px);
+}
+.work-hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+.work-hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* Show only on Mobile & Tablet */
+@media (max-width: 1024px) {
+    .work-hamburger {
+        display: flex;
+    }
+}
